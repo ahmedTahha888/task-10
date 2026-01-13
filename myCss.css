@@ -1,0 +1,32 @@
+.nav-links a {
+  position: relative;
+  padding-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a.active {
+  color: var(--color-primary) !important;
+  font-weight: bold;
+}
+
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--color-primary);
+  border-radius: 1px;
+}
+
+
+
+.indicator {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+
+#testimonial-indicators {
+  margin-top: 1.5rem;
+}
